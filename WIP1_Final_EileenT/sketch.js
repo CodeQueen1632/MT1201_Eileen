@@ -1,12 +1,26 @@
 //Eileen Tarrats
 //This is my WIP1_Final Project
+//Blinking Star
 function setup() {
   createCanvas(400, 400);
 }
 
 function draw() {
-  background(220);
-  line(50,50,200,200);
-  line(200,50,50,200);
+  background(220);  
+
+  stroke("black");
+  strokeWeight(3);
+
+//drawing a five point star using lines  
+ line(200,50,240,170);
+ line(240,170,350,170);
+ line(350,170,260,240);
+ line(260,240,300,350);
+ line(300,350,200,280);
+ line(200,280,100,350);
+ line(100,350,140,240);
+ line(140,240,50,170);
+ line(50,170,160,170);
+ line(160,170,200,50); 
   
 }
