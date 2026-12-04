@@ -26,14 +26,29 @@ function draw() {
   */ 
 }
   
-{
+{/*
   //Drawing a four sides of the square 
     line(100,100,250,100);
     line(250,100,250,250);
     line(250,250,100,250);
     line(100,250,100,100);
+*/
+}
+class Square{
+  constructor(x,y,size){
+    this.x = x;
+    this.y = y;
+    this.size = size;
+  
+  }
+  }
 
-}  
+draw(); {
+     line(100,100,250,100);
+    line(250,100,250,250);
+    line(250,250,100,250);
+    line(100,250,100,100);
+} 
 
  
  
