@@ -12,6 +12,14 @@ function draw() {
   stroke("black");
   strokeWeight(3);
 
+     fill("Blue");
+    line(100,100,250,100);
+    line(250,100,250,250);
+    line(250,250,100,250);
+    line(100,250,100,100);
+    ellipse(175,175,50,50);
+   
+
 //drawing a five point star using lines
 /*  
  line(200,50,240,170);
@@ -40,9 +48,14 @@ class Square{
     this.x = x;
     this.y = y;
     this.size = size;
-  
+ 
+    class Circle{}
+  constructor(x,y,size)
+  this.x = x;  
+  this.y = y;
+  this.size = size;
   }
-  }
+}
 
 draw(); {
      fill("Blue");
