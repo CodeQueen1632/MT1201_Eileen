@@ -6,12 +6,13 @@ function setup() {
 }
 
 function draw() {
-  background(220);  
+  background("LightBlue");  
 
   stroke("black");
   strokeWeight(3);
 
-//drawing a five point star using lines  
+//drawing a five point star using lines
+/*  
  line(200,50,240,170);
  line(240,170,350,170);
  line(350,170,260,240);
@@ -22,5 +23,17 @@ function draw() {
  line(140,240,50,170);
  line(50,170,160,170);
  line(160,170,200,50); 
-  
+  */ 
 }
+  
+{
+  //Drawing a four sides of the square 
+    line(100,100,250,100);
+    line(250,100,250,250);
+    line(250,250,100,250);
+    line(100,250,100,100);
+
+}  
+
+ 
+ 
