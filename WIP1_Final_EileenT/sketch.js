@@ -3,6 +3,7 @@
 //Blue square with a yellow cicle 
 function setup() {
   createCanvas(400, 400);
+  
 }
 
 function draw() {
