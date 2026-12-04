@@ -1,6 +1,6 @@
 //Eileen Tarrats
 //This is my WIP1_Final Project
-//Blinking Star
+//Blue square with a yellow cicle 
 function setup() {
   createCanvas(400, 400);
 }
@@ -44,11 +44,12 @@ class Square{
   }
 
 draw(); {
-     line(100,100,250,100);
+     fill("Blue");
+    line(100,100,250,100);
     line(250,100,250,250);
     line(250,250,100,250);
     line(100,250,100,100);
 } 
-
+    ellipse(175,175,50,50);
  
  
