@@ -43,6 +43,8 @@ function draw() {
     line(100,250,100,100);
 */
 }
+
+
 class Square{
   constructor(x,y,size){
     this.x = x;
