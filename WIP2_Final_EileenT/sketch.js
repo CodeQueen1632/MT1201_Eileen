@@ -8,8 +8,9 @@ let ball;
 
 function setup() {
   createCanvas(400, 400);
-  box = new box(100, 100, 150);
-  ball = new ball(175, 175, 50, 2, 1.5);
+  box = new square(100, 100, 150);
+  ball = new circle(175, 175, 50, 2, 1.5);
+  
 }
 
 function draw() {
@@ -27,8 +28,8 @@ function draw() {
   translate(x, y);
   beginShape();
 
-  for (let i = 0; i < points * 2; i++) {
-    const angle = i * PI / points - PI / 2;
+  for (let i = 0; i < POINTS * 2; i++) {
+    const angle = i * PI / POINTS- PI / 2;
     const radius = i % 2 === 0 ? outerRadius : innerRadius;
     vertex(cos(angle) * radius, sin(angle) * radius);
   }
@@ -41,7 +42,7 @@ function draw() {
 }
 
 // Shaking effect for the square when the circle bounces off it
-class Square {
+class square{
   constructor(x, y, size) {
     this.x = x;
     this.y = y;
@@ -76,7 +77,7 @@ class Square {
   }
 }
 
-class Circle {
+class circle{
   constructor(x, y, size, speedX, speedY) {
     this.x = x;
     this.y = y;
@@ -119,12 +120,20 @@ class Circle {
       square.startShake();
     }
   }
-/*
+
   draw(circle) {
     noStroke();
     fill("blue");
     ellipse(this.x, this.y, this.size, this.size);
   }
 }
-*/
+draw() {
+     fill("Blue");
+    line(100,100,250,100);
+    line(250,100,250,250);
+    line(250,250,100,250);
+    line(100,250,100,100);
+     fill("Orange");
+    ellipse(175,175,50,50);
+  }
 
