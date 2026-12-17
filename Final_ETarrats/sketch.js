@@ -5,23 +5,27 @@
 
 let lbox;
 let listballs = [];
+
+
 function setup() {
  
-  createCanvas(800,800);
+  createCanvas(800,800);{
   lbox = new Box(100, 100, 300);
   listballs[0] = new Ball(175, 175, 50, 2, 1.5);
   listballs[1]= new Ball(125,150,40,3,2.5);
   
 }
 
+ 
+}
 
 function mousePressed(){
   
- if (listballs.length < 5){
+ if (listballs.length < 15){
  let boom = new Ball(175,175,50,2,1.5);
   listballs.push(boom)
   }
-}
+} 
 function keyPressed(){
 
   if(listballs.length > 0){
@@ -30,7 +34,7 @@ listballs.pop();
   }
 }
 function draw() {
-  background("Gray");
+  background("LightGray");
  
   lbox.updateShake();
   lbox.draw();
@@ -55,7 +59,7 @@ class Box {
     this.y = y;
     this.size = size;
     this.shakeAmount = 0;
-    this.shakeTime = 0;
+    this.shakeTime = 10;
   }
 
   startShake() {
