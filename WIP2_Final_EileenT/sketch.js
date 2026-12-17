@@ -99,7 +99,7 @@ class Ball {
         this.speedY*= -1;
     
       
-      
+    print("bounce in square");  
     
     }
    
