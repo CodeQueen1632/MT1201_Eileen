@@ -24,9 +24,9 @@ function mousePressed(){
 }
 function keyPressed(){
 
-  if(listballs.length > 5){
-
-    
+  if(listballs.length > 0){
+listballs.pop();
+   
   }
 }
 function draw() {
@@ -105,7 +105,7 @@ class Ball {
         this.x < megabox.x + this.radius){
         this.speedX*= -1;
       
-    
+    megabox.startShake();
      
       print("bounce in square");
     }
@@ -119,7 +119,8 @@ class Ball {
         this.y< megabox.y + this.radius){ 
         this.speedY*= -1;
     
-      
+      megabox.startShake();
+     
       
     
     }

@@ -7,7 +7,7 @@ let lbox;
 let lball;
 
 function setup() {
- debugger
+ 
   createCanvas(800,800);
   lbox = new Box(100, 100, 300);
   lball = new Ball(175, 175, 50, 2, 1.5);
@@ -16,7 +16,7 @@ function setup() {
 
 function draw() {
   background("Gray");
- debugger;
+ 
   lbox.updateShake();
   lbox.draw();
 
@@ -95,7 +95,7 @@ class Ball {
     // Bounce off the top and bottom walls of the square.
     
    if (this.y > megabox.y + megabox.size - this.radius  ||
-        this.y< megabox.y + this.radius){ 
+        this.y< megabox.y + this.radius) { 
         this.speedY*= -1;
     
       
