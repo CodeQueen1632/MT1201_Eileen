@@ -25,9 +25,6 @@ function draw() {
   lball.display();
 
 
-
- 
-
 }
 
 // Shaking effect for the square when the circle bounces off it
@@ -92,7 +89,7 @@ class Ball {
       print("bounce in square");
     }
      
-  
+  }
 
 
     // Bounce off the top and bottom walls of the square.
@@ -108,11 +105,11 @@ class Ball {
    
    
   }
-   display(){
+   display() {
     fill("Blue");
     ellipse(this.x, this.y, this.radius * 2);
     
   }
-}
+
 
  
