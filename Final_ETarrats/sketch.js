@@ -4,27 +4,48 @@
 //the square, the square shakes. The circle is blue and the square is red.
 
 let lbox;
-let lball;
-
+let listballs = [];
 function setup() {
- debugger
+ 
   createCanvas(800,800);
   lbox = new Box(100, 100, 300);
-  lball = new Ball(175, 175, 50, 2, 1.5);
+  listballs[0] = new Ball(175, 175, 50, 2, 1.5);
+  listballs[1]= new Ball(125,150,40,3,2.5);
   
 }
 
+
+function mousePressed(){
+  
+ if (listballs.length < 5){
+ let boom = new Ball(175,175,50,2,1.5);
+  listballs.push(boom)
+  }
+}
+function keyPressed(){
+
+  if(listballs.length > 5){
+
+    
+  }
+}
 function draw() {
   background("Gray");
- debugger;
+ 
   lbox.updateShake();
   lbox.draw();
 
-  lball.move();
-  lball.bounce(lbox);
-  lball.display();
+  
 
 
+  
+  
+
+for (let table = 0; table < listballs.length; table += 1){
+  listballs[table].move();
+  listballs[table].bounce(lbox);
+  listballs[table].display();
+}
 }
 
 // Shaking effect for the square when the circle bounces off it
@@ -89,7 +110,7 @@ class Ball {
       print("bounce in square");
     }
      
-  }
+  
 
 
     // Bounce off the top and bottom walls of the square.
@@ -112,4 +133,4 @@ class Ball {
   }
 
 
- 
+}
